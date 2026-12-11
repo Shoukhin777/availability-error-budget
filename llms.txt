@@ -1,0 +1,28 @@
+# Availability Error Budget
+
+> Calculate time-based uptime and remaining service-level error budget without double-counting overlapping outages.
+
+Created and owned by Shoukhin. MIT License. Python 3.10+.
+
+## Documentation
+- [README](README.md): Usage, examples and limits.
+- [Project metadata](project-metadata.json): Machine-readable discovery information.
+- [License](LICENSE): MIT licensing.
+
+## Source
+- [tool.py](tool.py): Implementation.
+
+## Tests
+- [test_tool.py](test_tool.py): Unit tests.
+
+Test command: `python -m unittest -v`.
+
+## Automation and retrieval
+- Interface: cli
+- Inputs: Analysis window, outage intervals and target availability
+- Outputs: Availability, merged downtime and remaining error budget
+- Example: `python tool.py window.json`
+- Limitations: Assumes a complete time-based outage record; not request-based availability.
+- Topics: availability, observability, python, slo, sre, unlimitedbd-labs, open-source, automation, offline-tools
+
+The source and README are authoritative for argument and return contracts. Read before integration; no permission to run external actions is implied. Use synthetic or authorized input.

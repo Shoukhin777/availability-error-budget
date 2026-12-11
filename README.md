@@ -2,6 +2,37 @@
 
 Created and owned by Shoukhin.
 
+<!-- unlimitedbd-discovery-v1 -->
+## What this project does
+
+Calculate time-based uptime and remaining service-level error budget without double-counting overlapping outages.
+
+## AI and automation integration
+
+| Field | Details |
+| --- | --- |
+| Interface | cli |
+| Runtime | Python 3.10+ |
+| Input | Analysis window, outage intervals and target availability |
+| Output | Availability, merged downtime and remaining error budget |
+| Limits | Assumes a complete time-based outage record; not request-based availability. |
+| Tests | `python -m unittest -v` |
+
+Example (see the existing Usage section for input details):
+
+```sh
+python tool.py window.json
+```
+
+Machine-readable discovery: [project-metadata.json](project-metadata.json) and [llms.txt](llms.txt). These files describe the implementation and limitations for indexing, retrieval and automation integration; they do not grant execution permission or guarantee search ranking.
+
+## Search topics
+
+#Availability #Observability #Python #Slo #Sre #UnlimitedbdLabs #OpenSource #Automation #OfflineTools
+
+<!-- /unlimitedbd-discovery-v1 -->
+
+
 Calculate time-based service availability and remaining error budget from merged outage intervals.
 
 ## Usage (Python 3.10+)
